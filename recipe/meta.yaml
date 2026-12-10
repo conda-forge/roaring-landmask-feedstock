@@ -1,13 +1,13 @@
 {% set name = "roaring-landmask" %}
-{% set version = "0.11.0" %}
+{% set version = "0.12.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/roaring_landmask-{{ version }}.tar.gz
-  sha256: 551dd95d3c6b735ccea102b45bd0996b39581486a9934923265e87edfb3fdd15
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/roaring_landmask-{{ version }}.tar.gz
+  sha256: 0719db9285d63359532c3a82580dfa9b016c870c30c95a82b1fe49803c97cb31
 
 build:
   number: 0
